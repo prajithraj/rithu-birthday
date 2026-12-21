@@ -39,7 +39,7 @@ button{border:0;border-radius:999px;padding:15px 22px;margin:8px 5px;min-height:
 </style>
 </head>
 <body>
-<audio id="birthdayMusic" src="./birthday-music.mp3" preload="auto" loop playsinline></audio>
+<audio id="birthdayMusic" src="./birthday-music1.mp3" preload="auto" loop playsinline></audio>
 <div class="balloon b1" onclick="pop(this)" title="Pop me!"></div><div class="balloon b2" onclick="pop(this)" title="Pop me!"></div><div class="balloon b3" onclick="pop(this)" title="Pop me!"></div><div class="balloon b4" onclick="pop(this)" title="Pop me!"></div>
 <main>
  <div class="hero">
@@ -106,7 +106,7 @@ async function startSurprise(){
  }catch(error){
   surpriseStarted=true;
   button.textContent='🎉 Surprise Started — Tap to Try Music';
-  status.textContent='The celebration has started! Add birthday-music.mp3 to your GitHub repository to enable music.';
+  status.textContent='The celebration has started! Add birthday-music1.mp3 to your GitHub repository to enable music.';
  }
  celebrate(170);
  button.onclick=toggleBirthdayMusic;
@@ -116,7 +116,7 @@ async function toggleBirthdayMusic(){
  const status=document.getElementById('musicStatus');
  if(birthdayMusic.paused){
   try{await birthdayMusic.play();button.textContent='🔊 Music On — Enjoy the Surprise!';status.textContent='Birthday music is playing. 💗';}
-  catch(error){status.textContent='Please add birthday-music.mp3 beside index.html in your GitHub repository.';}
+  catch(error){status.textContent='Please add birthday-music1.mp3 beside index.html in your GitHub repository.';}
  }else{
   birthdayMusic.pause();button.textContent='🔇 Music Paused — Resume Surprise';status.textContent='Music paused. Tap again whenever you like.';
  }
